@@ -101,7 +101,7 @@ D_{s+1}U_s-U_{s-1}D_s=(N-2s)I_{V_s}.
 
 On the diagonal the two counts are $`N-s`$ and $`s`$. Off the diagonal they agree,
 with both equal to one when the sets differ in one element and zero otherwise.
-In particular, $`U_s`$ is injective for $`s<N/2`$ by taking the quadratic form
+In particular, $`U_s`$ is injective for $`s\lt N/2`$ by taking the quadratic form
 of this identity. Since $`B_{a,b}=U_{a-1}\cdots U_b/(a-b)!`$, this proves the full
 column rank of $`B_{k,j}`$.
 
@@ -117,7 +117,7 @@ implies
 ```
 
 ```math
-B_{s,i}^*B_{s,j}h=0\quad(i<j).
+B_{s,i}^*B_{s,j}h=0\quad(i\lt j).
 ```
 
 ```math
@@ -206,6 +206,8 @@ $`\binom Nk\ge (N/2)^k/k!`$. Thus, uniformly over $`N\ge2k`$ and integers $`r\ge
 ```
 
 ## Recovering the unrestricted coefficient exactly
+
+The [sharp unit-gain width](unit-gain-width.md) proves that matching the binomial moments through degree $`2k`$ is necessary and sufficient. It gives the limiting constant, the exact two-hit rule, and a width law for growing $`k`$. The following argument gives the order of growth through a general fixed-$`k`$ moment construction.
 
 The preceding estimate guarantees a constant fraction of the unrestricted receiver
 at width of order $`\sqrt N`$ for fixed $`k`$. The same order of width can also

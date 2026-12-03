@@ -7,6 +7,7 @@ A report is always correct in the stated ideal model. It may be inconclusive. Th
 - [Model and moment isolation](science/model.md): fault channel, reference and abstention rules, and the radial inequality.
 - [Exact endpoints](science/exact-endpoints.md): threshold r=k, explicit optimal sparse receiver, and exact k=1 success.
 - [Finite frontier](science/exact-frontier.md): finite moment optimization, modular construction and fixed-k asymptotics.
+- [Unit-gain reference width](science/unit-gain-width.md): exact moment-matching condition, Hermite-root constant at fixed k, integer parity at k=2, and minimum width as k grows below order sqrt(N).
 - [Implementation](science/implementation.md): conserving realizations, neutral registers and the gate and routing assumptions.
 - [Related work](references/RELATED_WORK.md): attribution and comparison with known-angle sensors and the independent Bell receiver.
 - [Learning route](learning/README.md): selected review, bridge and milestone path.

@@ -346,11 +346,13 @@ Use the [reference-frames bridge](REFERENCE_FRAMES_BRIDGE.md) for the educationa
 
 **Understanding target.** Combine the width obstruction and the modular protocol to obtain the fixed-hit scaling. Explain how reproducing binomial low-degree parity moments can make the Gram directions orthogonal and reach full normalized gain.
 
+At unit gain, justify the reverse implication by showing that every degree-$`k`$ row of $`G-P`$ has zero diagonal. Connect its vanishing cross terms to the first $`2k`$ binomial moments.
+
 **Prerequisites.** [M15](#m15-the-signal-factor-and-receiver-gain), [M25](#m25-an-upper-bound-for-intermediate-widths), [M26](#m26-a-modular-receiver-from-balanced-partitions), [M27](#m27-the-exact-finite-optimization).
 
 **Conceptual connection.** Distinguish the width needed for first nonzero success, for a constant fraction of the benchmark, and for exact saturation.
 
-**Canonical sources.** [Finite frontier and scaling](../science/exact-frontier.md)
+**Canonical sources.** [Finite frontier and scaling](../science/exact-frontier.md) · [Necessary and sufficient moments for unit gain](../science/unit-gain-width.md#unit-gain-forces-the-binomial-moments)
 
 ### M29 Operating the collective receiver
 
@@ -358,11 +360,13 @@ Use the [reference-frames bridge](REFERENCE_FRAMES_BRIDGE.md) for the educationa
 
 **Understanding target.** Locate the sector preparation, measurement dilation and neutral output record in the implementation. Distinguish idle qubits used during the event from gate count, connectivity and post-event output storage.
 
+Use the two-point rounding of each quadrature node to obtain a finite charge law. Explain why the nearest two grid points on opposite sides, with the stated offset, give positive weights at sufficiently large array size.
+
 **Prerequisites.** [M06](#m06-one-excitation-on-three-rails), [M12](#m12-the-total-resource-question), [M20](#m20-the-reciprocal-receiver-at-the-onset), [M24](#m24-the-exact-one-hit-resource-curve), [M26](#m26-a-modular-receiver-from-balanced-partitions), [M27](#m27-the-exact-finite-optimization).
 
 **Conceptual connection.** The collective design saves charged bypass qubits compared with local Bell pairs, while its circuit can require more shared control.
 
-**Canonical sources.** [Receiver implementation](../science/implementation.md) · [Related work](../references/RELATED_WORK.md)
+**Canonical sources.** [Receiver implementation](../science/implementation.md) · [Sparse charge law](../science/unit-gain-width.md#an-explicit-sparse-charge-law-for-fixed-trajectory-size) · [Related work](../references/RELATED_WORK.md)
 
 ### M30 The complete receiver story
 
@@ -370,8 +374,10 @@ Use the [reference-frames bridge](REFERENCE_FRAMES_BRIDGE.md) for the educationa
 
 **Understanding target.** Explain why the no-error promise isolates top-degree parity, how global number conservation bounds the available charge support, and how the onset receiver, one-hit formula and finite frontier solve the resulting design problem.
 
+Explain how testing nonnegative polynomials bounds the support width and why the fixed-hit Hermite constant gives way to $`2\sqrt{kN}`$ when the number of hits grows within the stated regime. Reconcile the continuous width obstruction with the exact two-hit parity rule.
+
 **Prerequisites.** [M15](#m15-the-signal-factor-and-receiver-gain), [M21](#m21-attaining-the-exact-threshold), [M24](#m24-the-exact-one-hit-resource-curve), [M28](#m28-fixed-hit-scaling-and-full-gain), [M29](#m29-operating-the-collective-receiver).
 
 **Conceptual connection.** State the regime and resource metric when comparing the result with known angle or uncapped bypass schemes. Distinguish the analytical conclusions from finite numerical and circuit checks.
 
-**Canonical sources.** [Scientific account](../science/README.md) · [Related work](../references/RELATED_WORK.md) · [Receiver implementation](../science/implementation.md)
+**Canonical sources.** [Scientific account](../science/README.md) · [Unit-gain reference width](../science/unit-gain-width.md) · [Related work](../references/RELATED_WORK.md) · [Receiver implementation](../science/implementation.md)
