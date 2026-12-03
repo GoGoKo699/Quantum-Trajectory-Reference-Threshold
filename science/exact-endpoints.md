@@ -12,7 +12,7 @@ For a receiver, define $`\eta_S=\langle Z_S\psi,E_SZ_S\psi\rangle`$ on a pure in
 For a mixed input the coefficient is averaged over its pure components. Let $`\eta^*_{N,k}(r)`$ be the largest worst-subset coefficient. The same optimal preparation and receiver attain the corresponding pointwise success for every angle in the interval.
 
 ```math
-\eta^*_{N,k}(r)=0\quad(r<k).
+\eta^*_{N,k}(r)=0\quad(r\lt k).
 ```
 
 ```math
@@ -42,7 +42,7 @@ Moment isolation says that $`E_S`$ annihilates $`Z_A\psi`$ for every $`|A|\le k`
 \sum_{|S|=k}\eta_S\le \langle\psi,\lvert K_k(q)-g(q)\rvert^2\psi\rangle.
 ```
 
-In each total-charge sector the sensor charges lie in a consecutive interval of width at most $`r`$. For $`r<k`$, interpolate $`K_k`$ on the sensor charges in that interval by a polynomial $`g`$ of degree at most $`r`$. The bound is then zero. For $`r=k`$, choose a consecutive interval $`a,\ldots,a+k`$ containing the sensor charge support. The interpolation polynomial $`F`$ with values $`F(a+j)=(-1)^j`$ has $`k`$th forward difference $`(-2)^k`$. Thus $`K_k-F`$ has degree at most $`k-1`$, and taking it as $`g`$ gives $`\sum_S\eta_S\le 1`$.
+In each total-charge sector the sensor charges lie in a consecutive interval of width at most $`r`$. For $`r\lt k`$, interpolate $`K_k`$ on the sensor charges in that interval by a polynomial $`g`$ of degree at most $`r`$. The bound is then zero. For $`r=k`$, choose a consecutive interval $`a,\ldots,a+k`$ containing the sensor charge support. The interpolation polynomial $`F`$ with values $`F(a+j)=(-1)^j`$ has $`k`$th forward difference $`(-2)^k`$. Thus $`K_k-F`$ has degree at most $`k-1`$, and taking it as $`g`$ gives $`\sum_S\eta_S\le 1`$.
 
 These sector bounds also apply to mixed inputs and classical randomizations. For number-conserving effects and interrogation, the probabilities depend only on the input blocks of fixed total charge. A zero wrong-label probability is a sum of nonnegative probabilities, so it is zero on every pure component of each occupied block. The bound on the mean coefficient over all subsets holds componentwise and hence for their mixture. The smallest subset coefficient is at most that mean.
 
@@ -112,7 +112,7 @@ Choose integer endpoints $`a,a+r\in[0,N]`$ with midpoint $`N/2+\delta`$ and $`|\
 \lambda_{\perp}=\frac{N^2-r^2-4\delta^2}{N(N-1)}.
 ```
 
-The transverse eigenvalue is at least $`r^2/N`$ exactly when $`N(N-r^2)\ge 4\delta^2`$. If $`r^2<N`$, the integer difference is at least one. If $`r^2=N`$, $`r`$ and $`N`$ have the same parity, so the midpoint can be exactly $`N/2`$. The charge sector with total charge $`a+r`$ supports both endpoints and yields the desired gain. For $`r=0`$, always abstaining attains the zero optimum.
+The transverse eigenvalue is at least $`r^2/N`$ exactly when $`N(N-r^2)\ge 4\delta^2`$. If $`r^2\lt N`$, the integer difference is at least one. If $`r^2=N`$, $`r`$ and $`N`$ have the same parity, so the midpoint can be exactly $`N/2`$. The charge sector with total charge $`a+r`$ supports both endpoints and yields the desired gain. For $`r=0`$, always abstaining attains the zero optimum.
 
 ### When $`r\ge\sqrt N`$
 

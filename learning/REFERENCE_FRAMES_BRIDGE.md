@@ -44,4 +44,6 @@ The example shows the two parts of the receiver design. Relational coherence kee
 
 The [model](../science/model.md) extends the amplitude cancellation to all candidate subsets. Requiring zero error throughout an open interval of angles forces the wrong effects to kill entire families of parity-weighted vectors. The [exact endpoints](../science/exact-endpoints.md) use this constraint to derive the idle-width threshold and build the measurement that reaches it. The [finite frontier](../science/exact-frontier.md) turns the same cancellation into an optimization over charge distributions. These steps concern event identification and are developed in this project from the symmetry framework in the review.
 
+At full gain, positive semidefiniteness of the Gram criterion forces the charge law to match every binomial moment through degree $`2k`$. The charge-compensation rule in the review then makes this a question about the narrowest allowed support band. The [width proof](../science/unit-gain-width.md) develops the orthogonal-polynomial and integer-grid arguments for that band. The review supplies the physical sector and reference-frame principles.
+
 Continue through the [project milestones](MILESTONES.md) or go straight to the [implementation](../science/implementation.md).

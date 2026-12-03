@@ -58,7 +58,7 @@ An explicit Dicke preparation step on a block of length $`m`$ uses the identity
  \sqrt{1-w/m}\,|0\rangle|D_{m-1,w}\rangle .
 ```
 
-On sorted words, the two representatives for $`0<w<m`$ differ only by exchanging wires 1 and $`w+1`$. Coherently count the current suffix weight, perform the corresponding exchange, and uncompute the count, which this exchange preserves. Sweep through progressively shorter suffixes. The two extreme weights require no exchange.
+On sorted words, the two representatives for $`0\lt w\lt m`$ differ only by exchanging wires 1 and $`w+1`$. Coherently count the current suffix weight, perform the corresponding exchange, and uncompute the count, which this exchange preserves. Sweep through progressively shorter suffixes. The two extreme weights require no exchange.
 
 For readout let $`V_a`$ prepare $`v_a`$ from the common anchor word. Reserve a neutral pointer flag for refusal and one for each $`a`$. For each $`a`$, apply $`V_a^\dagger`$ on the refusal flag only, then rotate that flag into flag $`a`$ on the anchor with amplitude $`\sqrt{\eta/\lambda_a}`$. Apply $`V_a`$ on the refusal flag only. Accepted branches retain the anchor and skip later steps. Finally rotate the accepted flag basis to the vectors $`c^{(a)}`$ and measure the resulting label. This realizes $`K`$ and never borrows a charged ancilla.
 
